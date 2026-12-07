@@ -43,7 +43,7 @@ const PAGES: BrainNode[] = [
   { id: "team", kind: "rule", title: "Team", summary: "Who looks after what." },
   { id: "resolver", kind: "rule", title: "What goes where", summary: "Which system is the home of each fact, and which page new information goes on." },
   { id: "pull", kind: "skill", title: "pull", summary: "Gets everyone's latest before work." },
-  { id: "push", kind: "skill", title: "push", summary: "Saves what was learned after work, after asking once." },
+  { id: "update", kind: "skill", title: "update", summary: "Saves what was learned after work, after asking once." },
   { id: "tidy", kind: "skill", title: "tidy", summary: "A weekly health check. It suggests changes and makes none until someone picks them." },
   { id: "triage", kind: "skill", title: "strata-triage", summary: "Gives a message a priority (P1, P2 or P3), a category and an owner.", sample: true },
   { id: "law", kind: "skill", title: "wa-strata-law", summary: "Looks up WA strata law, and says what is verified and what isn't." },
@@ -58,13 +58,13 @@ const PAGES: BrainNode[] = [
 ];
 
 const LINKS: [string, string][] = [
-  ["push", "resolver"],
+  ["update", "resolver"],
   ["tidy", "resolver"],
   ["tidy", "team"],
   ["onboarding", "resolver"],
   ["triage", "law"],
   ["guide", "pull"],
-  ["guide", "push"],
+  ["guide", "update"],
   ["guide", "tidy"],
   ["talks", "how"],
 ];
